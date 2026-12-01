@@ -7,38 +7,11 @@
 📦 **[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/moveyourcar-android/releases/latest)** · Android 6.0 이상
 
 <p align="center">
-  <img src="docs/screenshots/01_intro.png" width="280" alt="앞차는 언제 나가지? 내 차 앞엔 누가 이중주차했지?">
-  <img src="docs/screenshots/02_preview.png" width="280" alt="채팅과 홈 화면 미리보기">
+  <img src="docs/screenshots/1.png" width="100%">
+  <img src="docs/screenshots/2.png" width="100%">
+  <img src="docs/screenshots/3.png" width="100%">
+  <img src="docs/screenshots/4.png" width="100%">
 </p>
-
-## 왜 만들었나요
-
-이중주차는 양쪽 모두 불편합니다.
-
-- **이중주차한 사람**은 앞차가 언제 나갈지 몰라 계속 신경이 쓰입니다.
-- **막힌 사람**은 내려가 보고 나서야 차가 막힌 걸 알게 됩니다.
-
-차빼주세요는 출차 시간을 미리 공유하고, 차에 붙인 QR코드로 전화번호 없이 채팅하게 해서 이 문제를 해결합니다.
-
-## 어떻게 쓰나요
-
-### 먼저 주차한 사람
-
-QR코드를 앞 유리에 붙여두고, 언제 차를 뺄지 등록해 둡니다.
-
-| 연락용 QR 코드 | 출차 시간 등록 |
-|:---:|:---:|
-| <img src="docs/screenshots/03_myqr.png" width="260"> | <img src="docs/screenshots/04_time.png" width="260"> |
-| 전화번호 대신 앞 유리에 QR코드를 붙여요 | 1시간 뒤·3시간 뒤·내일 아침 중에 골라<br>출차 예정 시간을 남겨요 |
-
-### 이중주차한 사람
-
-앞차의 QR을 스캔하면 매칭되고, 앞차가 언제 나가는지 바로 볼 수 있습니다.
-
-| 앞차 QR 스캔 | 앞차 출차 시간 | 빠른 답장 | 출차 완료 알림 |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/05_scan.png" width="200"> | <img src="docs/screenshots/06_home.png" width="200"> | <img src="docs/screenshots/07_reply.png" width="200"> | <img src="docs/screenshots/08_exit.png" width="200"> |
-| 스캔 한 번으로<br>앞차와 매칭돼요 | 앱을 열면 앞차 출차 시간이<br>바로 보여요 | "지금 나갈게요", "10분만요"를<br>버튼으로 보내요 | 차를 옮기면 상대에게 알리고<br>매칭을 끝내요 |
 
 ## 기술 스택
 
