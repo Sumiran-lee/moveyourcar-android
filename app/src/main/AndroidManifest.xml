@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+>
+
+    <uses-permission-sdk-23 android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission-sdk-23 android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission-sdk-23 android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission-sdk-23 android:name="android.permission.CAMERA" />
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MoveYourCar">
+        <activity
+            android:name=".whatis"
+            android:exported="true" />
+        <activity
+            android:name=".firstgochat"
+            android:exported="true" />
+        <activity
+            android:name=".gochat"
+            android:exported="true" />
+        <activity
+            android:name=".secondcancelpop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Dialog" />
+        <activity
+            android:name=".mychatcancelpop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Dialog" />
+        <activity
+            android:name=".logoutpop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Dialog" />
+        <activity
+            android:name=".reschedule_pop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Sheet" />
+        <activity
+            android:name=".firstparking_pop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Sheet" />
+        <activity
+            android:name=".reschedulecheck_pop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Sheet" />
+        <activity
+            android:name=".secondparking_pop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Sheet" />
+        <activity
+            android:name=".cancelpop"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Dialog" />
+        <activity
+            android:name=".ViewPagerr"
+            android:exported="true" />
+        <activity
+            android:name=".ViewPager"
+            android:exported="true" />
+        <activity
+            android:name=".regetqr"
+            android:exported="true" />
+        <activity
+            android:name=".editprofile"
+            android:exported="true" />
+        <activity
+            android:name=".profile"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Gray" />
+        <activity
+            android:name=".home"
+            android:exported="true"
+            android:theme="@style/Theme.MoveYourCar.Gray" />
+        <activity
+            android:name=".login"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".setqr"
+            android:exported="true" />
+        <activity
+            android:name=".getQR"
+            android:exported="true" />
+        <activity
+            android:name=".register"
+            android:exported="true" />
+        <activity
+            android:name=".logincomplete"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity3"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity1"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity4"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity5"
+            android:exported="true" />
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="fullSensor"
+            tools:replace="screenOrientation" />
+        <activity
+            android:name=".firstact"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

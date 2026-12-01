@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".getQR">
+
+
+    <com.ssomai.android.scalablelayout.ScalableLayout
+        android:id="@+id/login1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:scale_base_height="640"
+        app:scale_base_width="400"
+        tools:layout_editor_absoluteX="176dp"
+        tools:layout_editor_absoluteY="152dp">
+
+        <ImageButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:background="@drawable/ic_close"
+            android:gravity="center"
+            android:text="X"
+            android:textColor="@color/black"
+            app:scale_height="35"
+            app:scale_left="10"
+            app:scale_top="10"
+            app:scale_width="35" />
+
+        <ImageButton
+            android:id="@+id/btn_intro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="0sp"
+            android:scaleType="centerCrop"
+            app:scale_height="150"
+            app:scale_left="0"
+            app:scale_top="-30"
+            app:scale_width="320"
+            app:srcCompat="@drawable/appintro" />
+
+
+        <ImageButton
+            android:id="@+id/btn_infor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="0sp"
+            android:scaleType="centerCrop"
+            app:scale_height="150"
+            app:scale_left="0"
+            app:scale_top="150"
+            app:scale_width="320"
+            app:srcCompat="@drawable/appinfor" />
+
+
+    </com.ssomai.android.scalablelayout.ScalableLayout>
+</RelativeLayout>

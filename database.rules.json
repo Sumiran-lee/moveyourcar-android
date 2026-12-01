@@ -1,0 +1,64 @@
+{
+  "rules": {
+    "moveyourcar": {
+      // 회원 정보: QR로 상대 차량번호·연락처를 봐야 해서 읽기는 로그인 사용자, 쓰기는 본인만
+      "UserAccount": {
+        "$uid": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid === $uid",
+          "password": { ".validate": false }
+        }
+      },
+
+      // 출차 예정 시간: 상대도 확인하므로 읽기는 로그인 사용자
+      "UserParkingtime": {
+        "$uid": {
+          ".read": "auth != null",
+          ".write": "auth != null && auth.uid === $uid"
+        }
+      },
+
+      "MyParkingtime": {
+        "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid"
+        }
+      },
+
+      "MyChatState": {
+        "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid"
+        }
+      },
+
+      // 매칭 방: $room = 먼저 주차한 사람(QR 주인), other/other = 매칭된 상대
+      "MyChatRoom": {
+        "$room": {
+          ".read": "auth != null",
+          // 방 주인은 자유롭게, 매칭된 상대는 출차 시 방 삭제만
+          ".write": "auth != null && (auth.uid === $room || (!newData.exists() && data.child('other/other').val() === auth.uid))",
+          "other": {
+            // 비어 있는 방에만, 자기 uid로만 매칭 신청 가능
+            ".write": "auth != null && !data.exists() && newData.child('other').val() === auth.uid"
+          }
+        }
+      },
+
+      // 채팅: 방 주인과 매칭된 상대만 읽고 쓴다
+      "Chat": {
+        "$room": {
+          ".read": "auth != null && (auth.uid === $room || root.child('moveyourcar/MyChatRoom/' + $room + '/other/other').val() === auth.uid)",
+          ".write": "auth != null && auth.uid === $room",
+          "messages": {
+            "$msg": {
+              // 새 메시지 추가만 허용 (남의 메시지 수정·삭제 불가)
+              ".write": "auth != null && !data.exists() && root.child('moveyourcar/MyChatRoom/' + $room + '/other/other').val() === auth.uid",
+              ".validate": "newData.child('text').isString() && newData.child('text').val().length <= 1000"
+            }
+          }
+        }
+      }
+    }
+  }
+}

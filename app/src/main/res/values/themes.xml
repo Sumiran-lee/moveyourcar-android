@@ -1,0 +1,174 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MoveYourCar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/tds_primary</item>
+        <item name="colorPrimaryDark">@color/tds_white</item>
+        <item name="colorAccent">@color/tds_primary</item>
+        <item name="colorControlActivated">@color/tds_primary</item>
+        <item name="android:textColorPrimary">@color/tds_ink</item>
+        <item name="android:windowBackground">@color/tds_white</item>
+        <item name="android:statusBarColor">@color/tds_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/tds_white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+
+    <style name="Theme.MoveYourCar.Gray">
+        <item name="android:windowBackground">@color/tds_bg</item>
+        <item name="android:statusBarColor">@color/tds_bg</item>
+    </style>
+
+    <style name="Tds.Button" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_height">56dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Tds.Button.Primary">
+        <item name="android:background">@drawable/tds_btn_primary</item>
+        <item name="android:textColor">@color/tds_white</item>
+    </style>
+
+    <style name="Tds.Button.White">
+        <item name="android:background">@drawable/tds_btn_white</item>
+        <item name="android:textColor">@color/tds_primary</item>
+    </style>
+
+    <style name="Tds.Button.Gray">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/tds_btn_gray</item>
+        <item name="android:textColor">#333D4B</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Tds.Button.Text">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/tds_row</item>
+        <item name="android:textColor">@color/tds_sub</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Tds.Title" parent="">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/tds_ink</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="Tds.Label" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/tds_tertiary</item>
+    </style>
+
+    <style name="Tds.Field" parent="">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/tds_input_underline</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/tds_ink</item>
+        <item name="android:textColorHint">@color/tds_disabled</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="android:gravity">center_vertical|start</item>
+    </style>
+
+    <style name="Tds.NavItem" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+
+    <style name="Tds.NavIcon" parent="">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="tint">@color/tds_nav_tint</item>
+    </style>
+
+    <style name="Tds.NavText" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">3dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/tds_nav_tint</item>
+    </style>
+
+    <style name="Tds.Chip" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/tds_chip</item>
+        <item name="android:textColor">@color/tds_chip_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Theme.MoveYourCar.Dialog" parent="android:Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">100%</item>
+        <item name="android:windowMinWidthMinor">100%</item>
+        <item name="android:backgroundDimAmount">0.4</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+        <item name="android:colorAccent">@color/tds_primary</item>
+    </style>
+
+    <style name="Theme.MoveYourCar.Sheet" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.4</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+        <item name="android:colorAccent">@color/tds_primary</item>
+    </style>
+
+    <style name="Tds.SheetItem" parent="Tds.Button.Text">
+        <item name="android:layout_height">56dp</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/tds_ink</item>
+    </style>
+    <!-- 회색 정보 박스의 한 줄: 왼쪽 회색 이름 / 오른쪽 진한 값 -->
+    <style name="Tds.InfoRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Tds.InfoKey" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#8B95A1</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Tds.InfoValue" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">end</item>
+        <item name="android:textColor">@color/tds_strong</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Tds.InfoLine" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/tds_bg</item>
+    </style>
+</resources>

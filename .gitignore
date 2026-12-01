@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 로컬 백업
+/_backup_*
+
+# 예전 위치의 Firebase 설정 (실제 빌드는 app/google-services.json 사용)
+/google-services.json
+.firebase/
+*.apk

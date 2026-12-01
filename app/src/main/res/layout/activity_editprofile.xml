@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lightBlue"
+    tools:context=".editprofile">
+
+    <com.ssomai.android.scalablelayout.ScalableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:scale_base_height="640"
+        app:scale_base_width="400"
+        app:scale_top="400">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:text="회원정보 수정"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="60"
+            app:scale_left="0"
+            app:scale_textsize="25"
+            app:scale_top="-270"
+            app:scale_width="150" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/edit_square"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center_vertical"
+            android:text="    이메일"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="60"
+            app:scale_left="0"
+            app:scale_textsize="25"
+            app:scale_top="-180"
+            app:scale_width="350" />
+
+
+        <EditText
+            android:id="@+id/text_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:inputType="textEmailAddress"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="50"
+            app:scale_left="60"
+            app:scale_textsize="20"
+            app:scale_top="-180"
+            app:scale_width="220" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/edit_square"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center_vertical"
+            android:text="   비밀번호"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="60"
+            app:scale_left="0"
+            app:scale_textsize="25"
+            app:scale_top="-80"
+            app:scale_width="350" />
+
+
+        <EditText
+            android:id="@+id/text_pwd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:inputType="textPersonName"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="50"
+            app:scale_left="60"
+            app:scale_textsize="20"
+            app:scale_top="-80"
+            app:scale_width="220" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/edit_square"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center_vertical"
+            android:text="  차량번호"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="60"
+            app:scale_left="0"
+            app:scale_textsize="25"
+            app:scale_top="20"
+            app:scale_width="350" />
+
+
+        <EditText
+            android:id="@+id/text_carnumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="50"
+            app:scale_left="60"
+            app:scale_textsize="25"
+            app:scale_top="20"
+            app:scale_width="220" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/edit_square"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center_vertical"
+            android:text="  전화번호"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="60"
+            app:scale_left="0"
+            app:scale_textsize="25"
+            app:scale_top="120"
+            app:scale_width="350" />
+
+        <EditText
+            android:id="@+id/text_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:inputType="phone"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="50"
+            app:scale_left="60"
+            app:scale_textsize="20"
+            app:scale_top="120"
+            app:scale_width="220" />
+
+        <ImageButton
+            android:id="@+id/btn_home"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="0sp"
+            android:scaleType="centerCrop"
+            app:scale_height="40"
+            app:scale_left="340"
+            app:scale_top="25"
+            app:scale_width="40"
+            app:srcCompat="@drawable/home" />
+
+        <Button
+            android:id="@+id/btn_editprofile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/edit_square"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:text="회원정보 수정하기"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="50"
+            app:scale_left="0"
+            app:scale_textsize="20"
+            app:scale_top="240"
+            app:scale_width="350" />
+
+    </com.ssomai.android.scalablelayout.ScalableLayout>
+</RelativeLayout>

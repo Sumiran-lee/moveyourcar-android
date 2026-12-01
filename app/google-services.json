@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "228195833108",
+    "firebase_url": "https://moveyourcar-cse2021-default-rtdb.firebaseio.com",
+    "project_id": "moveyourcar-cse2021",
+    "storage_bucket": "moveyourcar-cse2021.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228195833108:android:39d29576950261796d9e01",
+        "android_client_info": {
+          "package_name": "com.example.cseungeun"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtEQuS4XnwLF7nJn4QcYxlJnprTUjwGlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228195833108:android:1323c24c4ac937c36d9e01",
+        "android_client_info": {
+          "package_name": "com.moveyourcar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtEQuS4XnwLF7nJn4QcYxlJnprTUjwGlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

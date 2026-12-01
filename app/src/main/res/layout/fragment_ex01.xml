@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/lightBlue"
+    android:orientation="vertical"
+    tools:context=".Ex01Fragment">
+
+    <com.ssomai.android.scalablelayout.ScalableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:scale_base_height="640"
+        app:scale_base_width="400">
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:scale_height="180"
+            app:scale_left="0"
+            app:scale_top="60"
+            app:scale_width="460"
+            app:srcCompat="@drawable/introt" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:gravity="center"
+            app:scale_height="400"
+            app:scale_left="0"
+            app:scale_top="0"
+            app:scale_width="400"
+            app:srcCompat="@drawable/intro" />
+
+    </com.ssomai.android.scalablelayout.ScalableLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A안 토스트: 진한 잉크색 94% 불투명 + 16dp 라운드 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#F0191F28" />
+    <corners android:radius="16dp" />
+</shape>

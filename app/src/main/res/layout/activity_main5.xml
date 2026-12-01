@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MainActivity5">
+
+    <com.ssomai.android.scalablelayout.ScalableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:scale_base_height="640"
+        app:scale_base_width="400">
+
+        <Button
+            android:id="@+id/btn_twoparking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/round"
+            android:backgroundTint="@color/lightBlue"
+            android:fontFamily="@font/paybooc"
+            android:text="이중주차하기"
+            android:textStyle="bold"
+            app:scale_height="55"
+            app:scale_textsize="20"
+            app:scale_top="200"
+            app:scale_width="200" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/paybooc"
+            android:gravity="bottom"
+            android:text="차량번호"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="45"
+            app:scale_left="80"
+            app:scale_textsize="25"
+            app:scale_top="250"
+            app:scale_width="100" />
+
+        <TextView
+            android:id="@+id/text_carnumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/paybooc"
+            android:gravity="bottom"
+            android:text=""
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="45"
+            app:scale_left="180"
+            app:scale_textsize="25"
+            app:scale_top="250"
+            app:scale_width="70" />
+
+        <TextView
+            android:id="@+id/textView17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/paybooc"
+            android:gravity="bottom"
+            android:text="앞에"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="45"
+            app:scale_left="250"
+            app:scale_textsize="25"
+            app:scale_top="250"
+            app:scale_width="80" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/paybooc"
+            android:text="이중주차하시겠습니까?"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            app:scale_height="40"
+            app:scale_left="50"
+            app:scale_textsize="30"
+            app:scale_top="310"
+            app:scale_width="300" />
+
+        <ImageButton
+            android:id="@+id/btn_rescanqr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:padding="0sp"
+            android:scaleType="centerCrop"
+            app:scale_height="65"
+            app:scale_left="305"
+            app:scale_top="35"
+            app:scale_width="65"
+            app:srcCompat="@drawable/scanqrw" />
+
+
+    </com.ssomai.android.scalablelayout.ScalableLayout>
+</RelativeLayout>

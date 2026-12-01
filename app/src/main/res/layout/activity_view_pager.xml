@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/lightBlue"
+    tools:context=".login">
+
+    <com.ssomai.android.scalablelayout.ScalableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/paybooc"
+        app:scale_base_height="640"
+        app:scale_base_width="400"
+        tools:layout_editor_absoluteX="176dp"
+        tools:layout_editor_absoluteY="152dp">
+
+        <ImageButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:background="@drawable/ic_close"
+            android:gravity="center"
+            android:text="X"
+            android:textColor="@color/black"
+            app:scale_height="35"
+            app:scale_left="5"
+            app:scale_top="5"
+            app:scale_width="35" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/paybooc"
+            android:gravity="center"
+            android:text="옆으로 넘겨주세요"
+            android:textStyle="bold"
+            app:scale_height="20"
+            app:scale_left="270"
+            app:scale_textsize="15"
+            app:scale_top="10"
+            app:scale_width="120" />
+
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/pager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            app:scale_height="600"
+            app:scale_left="0"
+            app:scale_top="0"
+            app:scale_width="400" />
+
+
+    </com.ssomai.android.scalablelayout.ScalableLayout>
+</RelativeLayout>

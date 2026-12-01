@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:background="@drawable/tds_nav_bg"
+    android:orientation="horizontal"
+    android:paddingBottom="6dp">
+
+    <LinearLayout
+        android:id="@+id/nav_home"
+        style="@style/Tds.NavItem">
+        <androidx.appcompat.widget.AppCompatImageView
+            style="@style/Tds.NavIcon"
+            android:duplicateParentState="true"
+            android:src="@drawable/ic_tb_home" />
+        <TextView
+            style="@style/Tds.NavText"
+            android:duplicateParentState="true"
+            android:text="홈" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_parking"
+        style="@style/Tds.NavItem">
+        <androidx.appcompat.widget.AppCompatImageView
+            style="@style/Tds.NavIcon"
+            android:duplicateParentState="true"
+            android:src="@drawable/ic_tb_parking" />
+        <TextView
+            style="@style/Tds.NavText"
+            android:duplicateParentState="true"
+            android:text="주차현황" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_chat"
+        style="@style/Tds.NavItem">
+        <androidx.appcompat.widget.AppCompatImageView
+            style="@style/Tds.NavIcon"
+            android:duplicateParentState="true"
+            android:src="@drawable/ic_tb_message" />
+        <TextView
+            style="@style/Tds.NavText"
+            android:duplicateParentState="true"
+            android:text="채팅" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/nav_profile"
+        style="@style/Tds.NavItem">
+        <androidx.appcompat.widget.AppCompatImageView
+            style="@style/Tds.NavIcon"
+            android:duplicateParentState="true"
+            android:src="@drawable/ic_tb_user" />
+        <TextView
+            style="@style/Tds.NavText"
+            android:duplicateParentState="true"
+            android:text="내 정보" />
+    </LinearLayout>
+</LinearLayout>
