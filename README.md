@@ -7,10 +7,8 @@
 📦 **[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/moveyourcar-android/releases/latest)** · Android 6.0 이상
 
 <p align="center">
-  <img src="docs/screenshots/1.png" width="100%">
-  <img src="docs/screenshots/2.png" width="100%">
-  <img src="docs/screenshots/3.png" width="100%">
-  <img src="docs/screenshots/4.png" width="100%">
+  <img src="docs/screenshots/row1.png" width="100%">
+  <img src="docs/screenshots/row2.png" width="100%">
 </p>
 
 ## 기술 스택
@@ -30,17 +28,6 @@
   - 회원 정보·주차 정보는 본인만 수정
   - 매칭은 빈 방에 자기 계정으로만 신청 가능
   - 채팅은 방 주인과 매칭된 상대만 읽고, 상대는 새 메시지 추가만 가능
-
-**디자인**
-- 화면을 하나의 디자인 시스템(색상·버튼·입력창 스타일)으로 통일
-- 시스템 기본 Toast를 상태(성공·오류·안내)별 아이콘이 있는 커스텀 토스트로 교체 (`TdsToast`)
-- 이미지로 통째로 그려져 있던 화면(회원가입 완료 등)을 실제 레이아웃으로 재작성
-- 새 앱 아이콘 (adaptive icon)
-
-**구조·버그**
-- 패키지명 정리 (`com.example.cseungeun` → `com.moveyourcar.app`)
-- 로그인 상태면 시작 화면을 건너뛰고, 시작하기 버튼이 눌리지 않던 문제 수정
-- 데이터 변경 때마다 같은 채팅 메시지가 반복 전송될 수 있던 리스너 수정
 
 ## 실행하기
 
