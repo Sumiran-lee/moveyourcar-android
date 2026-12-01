@@ -7,8 +7,7 @@
 📦 **[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/moveyourcar-android/releases/latest)** · Android 6.0 이상
 
 <p align="center">
-  <img src="docs/screenshots/row1.png" width="100%">
-  <img src="docs/screenshots/row2.png" width="100%">
+  <img src="docs/screenshots/screens.png" width="100%">
 </p>
 
 ## 기술 스택
