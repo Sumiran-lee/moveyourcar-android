@@ -4,6 +4,8 @@
 
 > 2021 제9회 K-Hackathon 우수상 수상작
 
+📦 **[APK 다운로드 (Releases)](https://github.com/Sumiran-lee/moveyourcar-android/releases/latest)** · Android 6.0 이상
+
 ## 어떻게 쓰나요
 
 1. 회원가입 후 **내 차 QR코드**를 만들어 앞 유리에 붙여둡니다.
